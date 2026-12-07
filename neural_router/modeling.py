@@ -44,7 +44,7 @@ def _resolve(ref: str, **hub_kwargs) -> tuple[str, dict]:
         raise FileNotFoundError(
             f"Router '{ref}' is not a local file or directory, and fetching it from the Hub failed "
             f"({type(e).__name__}). Pass an exported .safetensors or a repo id such as "
-            "'WhiFlash/Qwen3-8B-NeuralRouter-df-e3'."
+            "'dai-cambridge/Qwen3-8B-WhiFlash-NeuralRouter-df-e3'."
         ) from e
     try:
         return weights, _load_json(hf_hub_download(ref, ROUTER_CONFIG_NAME, **hub_kwargs))

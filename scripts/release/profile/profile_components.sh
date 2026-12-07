@@ -80,8 +80,8 @@ mkdir -p "$OUTPUT_DIR"
 
 # Format: target : dflash_draft : eagle3_draft : ALGO : short_name
 declare -a MODELS_2DRAFTS_ALGO_NAMES=(
-    "Qwen/Qwen3-4B:z-lab/Qwen3-4B-DFlash-b16:WhiFlash/Qwen3-4B-EAGLE3:WHIFLASH:qwen3-4b"
-    "Qwen/Qwen3-8B:z-lab/Qwen3-8B-DFlash-b16:WhiFlash/Qwen3-8B-EAGLE3:WHIFLASH:qwen3-8b"
+    "Qwen/Qwen3-4B:z-lab/Qwen3-4B-DFlash-b16:dai-cambridge/Qwen3-4B-EAGLE3:WHIFLASH:qwen3-4b"
+    "Qwen/Qwen3-8B:z-lab/Qwen3-8B-DFlash-b16:dai-cambridge/Qwen3-8B-EAGLE3:WHIFLASH:qwen3-8b"
     "meta-llama/Llama-3.1-8B-Instruct:z-lab/LLaMA3.1-8B-Instruct-DFlash-UltraChat:yuhuili/EAGLE3-LLaMA3.1-Instruct-8B:WHIFLASH:llama3.1-8b"
 )
 

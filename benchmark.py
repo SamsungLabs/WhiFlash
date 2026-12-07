@@ -123,7 +123,7 @@ def main() -> None:
         "--whiflash-neural-router-path",
         type=str,
         default=None,
-        help="WHIFLASH: router checkpoint — a Hub repo id (e.g. 'WhiFlash/Qwen3-8B-NeuralRouter-df-e3'), "
+        help="WHIFLASH: router checkpoint — a Hub repo id (e.g. 'dai-cambridge/Qwen3-8B-WhiFlash-NeuralRouter-df-e3'), "
         "a local directory, or an exported .safetensors file. Required if --whiflash-router is 'neural'.",
     )
     parser.add_argument(

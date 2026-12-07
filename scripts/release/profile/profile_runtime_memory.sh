@@ -24,14 +24,14 @@ export HF_HUB_CACHE="${HF_HUB_CACHE:-$HOME/.cache/huggingface/hub}"
 
 # Each entry: MODEL_NAME:DFLASH_DRAFT:EAGLE3_DRAFT:TAG
 MODEL_CONFIGS=(
-    "Qwen/Qwen3-8B:z-lab/Qwen3-8B-DFlash-b16:WhiFlash/Qwen3-8B-EAGLE3:qwen3_8b"
-    "Qwen/Qwen3-4B:z-lab/Qwen3-4B-DFlash-b16:WhiFlash/Qwen3-4B-EAGLE3:qwen3_4b"
+    "Qwen/Qwen3-8B:z-lab/Qwen3-8B-DFlash-b16:dai-cambridge/Qwen3-8B-EAGLE3:qwen3_8b"
+    "Qwen/Qwen3-4B:z-lab/Qwen3-4B-DFlash-b16:dai-cambridge/Qwen3-4B-EAGLE3:qwen3_4b"
 )
 
 # Neural router models per model type. A name with a '/' is a Hub repo id; a bare name is a
 # local export at ${CKPT_ROOT}/neural_routers/<name>.safetensors.
-NEURAL_ROUTERS_Qwen3_8B=("WhiFlash/Qwen3-8B-NeuralRouter-df-e3")
-NEURAL_ROUTERS_Qwen3_4B=("WhiFlash/Qwen3-4B-NeuralRouter-df-e3")
+NEURAL_ROUTERS_Qwen3_8B=("dai-cambridge/Qwen3-8B-WhiFlash-NeuralRouter-df-e3")
+NEURAL_ROUTERS_Qwen3_4B=("dai-cambridge/Qwen3-4B-WhiFlash-NeuralRouter-df-e3")
 
 # Token lengths to profile
 MAX_NEW_TOKENS_LIST=(2048)

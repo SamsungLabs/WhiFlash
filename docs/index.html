@@ -71,15 +71,15 @@
             <div class="column has-text-centered">
               <div class="publication-links">
                 <span class="link-block">
-                <a href="https://arxiv.org/pdf/2606.07710" class="external-link button is-normal is-rounded is-dark">
+                <a href="https://aclanthology.org/2026.findings-emnlp.633.pdf" class="external-link button is-normal is-rounded is-dark">
                   <span class="icon"><i class="fas fa-file-pdf"></i></span>
                 <span>Paper</span>
                 </a>
                 </span>
                 <span class="link-block">
-                <a href="https://arxiv.org/abs/2606.07710" class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon"><i class="ai ai-arxiv"></i></span>
-                <span>arXiv</span>
+                <a href="https://aclanthology.org/2026.findings-emnlp.633/" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon"><i class="fas fa-book-open"></i></span>
+                <span>ACL Anthology</span>
                 </a>
                 </span>
                 <span class="link-block">
@@ -100,14 +100,14 @@
               <!-- Released checkpoints get their own row (mirrors the README badge layout). -->
               <div class="publication-links">
                 <span class="link-block">
-                <a href="https://huggingface.co/collections/WhiFlash/specvocab"
+                <a href="https://huggingface.co/collections/dai-cambridge/specvocab"
                   class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">🤗</span>
                 <span>Draft Models</span>
                 </a>
                 </span>
                 <span class="link-block">
-                <a href="https://huggingface.co/collections/WhiFlash/whiflash-neural"
+                <a href="https://huggingface.co/collections/dai-cambridge/whiflash"
                   class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">🤗</span>
                 <span>Router Models</span>
@@ -197,7 +197,8 @@
             <p>
               At each speculation round, the <strong>target model</strong> produces the next-token distribution and
               hidden states.
-              A <strong>token-level router</strong> takes these features as inputs and selects which drafter to run next:
+              A <strong>token-level router</strong> takes these features as inputs and selects which drafter to run
+              next:
             </p>
 
             <ul>
@@ -247,6 +248,7 @@
           </div>
 
           <div style="max-width: 680px; margin: 0 auto; overflow-x: auto;">
+            <!-- beautify ignore:start -->
             <table class="table is-bordered has-text-centered"
               style="width: 100%; margin: 0 auto; border-collapse: separate; border-spacing: 0;">
               <thead>
@@ -306,12 +308,13 @@
                 </tr>
               </tbody>
             </table>
+            <!-- beautify ignore:end -->
           </div>
 
           <div class="content has-text-justified" style="margin-top: 1rem;">
             <p>
               📄 Full results of acceptance length and speedup tables for all models are in the
-              <a href="https://arxiv.org/pdf/2606.07710">paper</a>.
+              <a href="https://aclanthology.org/2026.findings-emnlp.633.pdf">paper</a>.
             </p>
           </div>
 
@@ -329,6 +332,7 @@
           </div>
 
           <div style="max-width: 760px; margin: 0 auto; overflow-x: auto;">
+            <!-- beautify ignore:start -->
             <table class="table is-bordered has-text-centered ddtree-table">
                 <thead>
                   <tr><th>Model</th><th class="method">Method</th><th>Chat</th><th>Math</th><th>Coding</th><th>Agentic</th><th>Avg.</th></tr>
@@ -350,6 +354,7 @@
                   <tr class="whiflash"><td class="method"><span class="hprune">WhiFlash</span>-Neural (ddt-e3-b128)</td><td class="best">3.27×</td><td class="best">6.62×</td><td>6.10×</td><td class="best">3.71×</td><td class="best">4.93×</td></tr>
                 </tbody>
             </table>
+            <!-- beautify ignore:end -->
           </div>
 
           <div class="content has-text-justified" style="margin-top: 1rem;">
@@ -368,15 +373,20 @@
   <section class="section" id="bibtex">
     <div class="container is-max-desktop content">
       <h2 class="title">BibTeX</h2>
-      <pre><code>@misc{kwon2026whiflash,
-        title={{WhiFlash: Accelerating Speculative Decoding with Token-Level Cross-Paradigm Routing}},
-        author={Young D. Kwon and Miles Williams and Rui Li and Alexandros Kouris and Stylianos I. Venieris},
-        year={2026},
-        eprint={2606.07710},
-        archivePrefix={arXiv},
-        primaryClass={cs.LG},
-        url={https://arxiv.org/abs/2606.07710},
-      }</code></pre>
+      <pre><code>@inproceedings{kwon-etal-2026-whiflash,
+    title = "{W}hi{F}lash: Accelerating Speculative Decoding with Token-Level Cross-Paradigm Routing",
+    author = "Kwon, Young D. and Williams, Miles and Li, Rui and Kouris, Alexandros and Venieris, Stylianos I.",
+    editor = "Lee, Hung-Yi  and Dev, Sunipa  and Li, Jessy  and Elliott, Desmond",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.findings-emnlp.633/",
+    doi = "10.18653/2026.findings-emnlp.633",
+    pages = "13286--13303",
+    ISBN = "979-8-89176-462-0"
+}</code></pre>
     </div>
   </section>
 
@@ -385,7 +395,7 @@
   <footer class="footer">
     <div class="container">
       <div class="content has-text-centered">
-        <a class="icon-link" href="https://arxiv.org/pdf/2606.07710" aria-label="Paper PDF">
+        <a class="icon-link" href="https://aclanthology.org/2026.findings-emnlp.633.pdf" aria-label="Paper PDF">
           <i class="fas fa-file-pdf"></i>
         </a>
         <a class="icon-link" href="https://github.com/SamsungLabs/WhiFlash" aria-label="GitHub">

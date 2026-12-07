@@ -17,11 +17,11 @@ BASE_PATH="${WHIFLASH_CKPT_ROOT:-$HOME/checkpoints/whiflash}"
 case "$MODEL_NAME" in
     Qwen3-8B)
         DFLASH_MODEL="z-lab/Qwen3-8B-DFlash-b16"
-        EAGLE_MODEL="WhiFlash/Qwen3-8B-EAGLE3"
+        EAGLE_MODEL="dai-cambridge/Qwen3-8B-EAGLE3"
         ;;
     Qwen3-4B)
         DFLASH_MODEL="z-lab/Qwen3-4B-DFlash-b16"
-        EAGLE_MODEL="WhiFlash/Qwen3-4B-EAGLE3"
+        EAGLE_MODEL="dai-cambridge/Qwen3-4B-EAGLE3"
         ;;
     Llama-3.1-8B-Instruct)
         DFLASH_MODEL="z-lab/LLaMA3.1-8B-Instruct-DFlash-UltraChat"

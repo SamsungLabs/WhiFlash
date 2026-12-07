@@ -30,20 +30,20 @@ DDTREE_MODELS=(
 DDTREE_TREE_BUDGETS=(32 128)
 
 EAGLE3_MODELS=(
-  "Qwen/Qwen3-8B:WhiFlash/Qwen3-8B-EAGLE3:EAGLE3:default"
+  "Qwen/Qwen3-8B:dai-cambridge/Qwen3-8B-EAGLE3:EAGLE3:default"
 )
 
 WHIFLASH_MODELS=(
-  "Qwen/Qwen3-8B:z-lab/Qwen3-8B-DFlash-b16:WhiFlash/Qwen3-8B-EAGLE3:WHIFLASH:default"
+  "Qwen/Qwen3-8B:z-lab/Qwen3-8B-DFlash-b16:dai-cambridge/Qwen3-8B-EAGLE3:WHIFLASH:default"
 )
 
 WHIFLASH_ROUTER="neural"
 # "<target model>:<router checkpoint>:<drafter pair>:<ddtree tree budget, or ->". The checkpoint is a Hub
 # repo id or a bare name for a local export at ${BASE_DIR}/neural_routers/<name>.safetensors.
 WHIFLASH_ROUTER_MODELS=(
-    "Qwen/Qwen3-8B:WhiFlash/Qwen3-8B-NeuralRouter-df-e3:df-e3:-"
-    "Qwen/Qwen3-8B:WhiFlash/Qwen3-8B-NeuralRouter-ddt-e3-b32:ddt-e3:32"
-    "Qwen/Qwen3-8B:WhiFlash/Qwen3-8B-NeuralRouter-ddt-e3-b128:ddt-e3:128"
+    "Qwen/Qwen3-8B:dai-cambridge/Qwen3-8B-WhiFlash-NeuralRouter-df-e3:df-e3:-"
+    "Qwen/Qwen3-8B:dai-cambridge/Qwen3-8B-WhiFlash-NeuralRouter-ddt-e3-b32:ddt-e3:32"
+    "Qwen/Qwen3-8B:dai-cambridge/Qwen3-8B-WhiFlash-NeuralRouter-ddt-e3-b128:ddt-e3:128"
 )
 
 # sweep = every threshold below; calibrated = one per (model, category, pair) from WHIFLASH_THRESHOLDS.

@@ -21,22 +21,22 @@ Usage:
     uv run profile_memory.py \
         --speculative-algorithm EAGLE3 \
         --model-name-or-path Qwen/Qwen3-8B \
-        --draft-name-or-path WhiFlash/Qwen3-8B-EAGLE3
+        --draft-name-or-path dai-cambridge/Qwen3-8B-EAGLE3
 
     uv run profile_memory.py \
         --speculative-algorithm WHIFLASH \
         --whiflash-router entropy \
         --model-name-or-path Qwen/Qwen3-8B \
         --draft-name-or-path z-lab/Qwen3-8B-DFlash-b16 \
-        --whiflash-eagle-draft WhiFlash/Qwen3-8B-EAGLE3
+        --whiflash-eagle-draft dai-cambridge/Qwen3-8B-EAGLE3
 
     uv run profile_memory.py \
         --speculative-algorithm WHIFLASH \
         --whiflash-router neural \
-        --whiflash-neural-router-path WhiFlash/Qwen3-8B-NeuralRouter-df-e3 \
+        --whiflash-neural-router-path dai-cambridge/Qwen3-8B-WhiFlash-NeuralRouter-df-e3 \
         --model-name-or-path Qwen/Qwen3-8B \
         --draft-name-or-path z-lab/Qwen3-8B-DFlash-b16 \
-        --whiflash-eagle-draft WhiFlash/Qwen3-8B-EAGLE3
+        --whiflash-eagle-draft dai-cambridge/Qwen3-8B-EAGLE3
 
 Output:
     - JSON report: <output_prefix>_memory.json

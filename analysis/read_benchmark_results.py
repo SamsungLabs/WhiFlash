@@ -121,7 +121,7 @@ def _classify_neural_config(config_name, model_type=None):
 
     Args:
         config_name: e.g., "neural_df-e3_Qwen3-8B_dolci_v1_0.5", or for a published router
-                     "neural_df-e3_Qwen3-8B-NeuralRouter-df-e3_0.5"
+                     "neural_df-e3_Qwen3-8B-WhiFlash-NeuralRouter-df-e3_0.5"
         model_type: If provided, only check routers for this model type.
                     If None, check all known router models across all model types.
 
@@ -141,10 +141,12 @@ def _classify_neural_config(config_name, model_type=None):
             # Short tag = token after the model name: "Qwen3-8B_dolci_v1" -> "dolci"
             tag = router_model.split("_")[1]
             return f"WHIFLASH_neural_{tag}"
-    # Published routers ("neural_df-e3_Qwen3-8B-NeuralRouter-df-e3_1.0", as written by
-    # scripts/release/benchmark/benchmark.sh) are the dolci-trained ones.
+    # Published routers ("neural_df-e3_Qwen3-8B-WhiFlash-NeuralRouter-df-e3_1.0", as written by
+    # scripts/release/benchmark/benchmark.sh) are the dolci-trained ones. Logs from before the rename
+    # use "<target>-NeuralRouter-", so the "-WhiFlash" infix is optional.
     if "-NeuralRouter-" in config_name:
-        if model_type is None or MODEL_TYPE_PATTERNS.get(model_type, "") + "-NeuralRouter-" in config_name:
+        pattern = re.escape(MODEL_TYPE_PATTERNS.get(model_type, ""))
+        if model_type is None or re.search(rf"{pattern}(-WhiFlash)?-NeuralRouter-", config_name):
             return "WHIFLASH_neural_dolci"
     return None
 

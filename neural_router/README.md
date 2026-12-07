@@ -55,4 +55,4 @@ The exported `.safetensors` is what you pass to WhiFlash via `--whiflash-neural-
 **Notes.**
 
 - Supported targets in these scripts are `Qwen/Qwen3-8B`, `Qwen/Qwen3-4B`, and `meta-llama/Llama-3.1-8B-Instruct`.
-- For Qwen targets, `generate_training_data.sh` uses our released EAGLE-3 drafters (`WhiFlash/Qwen3-8B-EAGLE3`, `WhiFlash/Qwen3-4B-EAGLE3`), the stronger drafters from the paper.
+- For Qwen targets, `generate_training_data.sh` uses our released EAGLE-3 drafters (`dai-cambridge/Qwen3-8B-EAGLE3`, `dai-cambridge/Qwen3-4B-EAGLE3`), the stronger drafters from the paper.

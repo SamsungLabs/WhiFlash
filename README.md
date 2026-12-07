@@ -9,14 +9,14 @@
 
 <p align="center">
 <a href="assets/kwon2026whiflash.pdf"><img src="https://img.shields.io/badge/Paper-PDF-red" alt="Paper"></a>
-<a href="https://arxiv.org/abs/2606.07710"><img src="https://img.shields.io/badge/arXiv-2606.07710-b31b1b" alt="arXiv"></a>
+<a href="https://aclanthology.org/2026.findings-emnlp.633/"><img src="https://img.shields.io/badge/ACL-Anthology-ED1C24" alt="ACL Anthology"></a>
 <a href="https://samsunglabs.github.io/WhiFlash/"><img src="https://img.shields.io/badge/Project-Page-blue" alt="Project Page"></a>
 <a href="./LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey" alt="License"></a>
 </p>
 
 <p align="center">
-<a href="https://huggingface.co/collections/WhiFlash/specvocab"><img src="https://img.shields.io/badge/Draft%20Models-EAGLE--3-FFD21E?logo=huggingface" alt="EAGLE-3 draft models on Hugging Face"></a>
-<a href="https://huggingface.co/collections/WhiFlash/whiflash-neural"><img src="https://img.shields.io/badge/Router%20Models-WhiFlash--Neural-FFD21E?logo=huggingface" alt="WhiFlash-Neural router models on Hugging Face"></a>
+<a href="https://huggingface.co/collections/dai-cambridge/specvocab"><img src="https://img.shields.io/badge/Draft%20Models-EAGLE--3-FFD21E?logo=huggingface" alt="EAGLE-3 draft models on Hugging Face"></a>
+<a href="https://huggingface.co/collections/dai-cambridge/whiflash"><img src="https://img.shields.io/badge/Router%20Models-WhiFlash--Neural-FFD21E?logo=huggingface" alt="WhiFlash-Neural router models on Hugging Face"></a>
 </p>
 
 ## 📰 News
@@ -124,9 +124,9 @@ uv run benchmark.py \
     --speculative-algorithm WHIFLASH \
     --model-name-or-path Qwen/Qwen3-8B \
     --draft-name-or-path z-lab/Qwen3-8B-DFlash-b16 \
-    --whiflash-eagle-draft WhiFlash/Qwen3-8B-EAGLE3 \
+    --whiflash-eagle-draft dai-cambridge/Qwen3-8B-EAGLE3 \
     --whiflash-router neural \
-    --whiflash-neural-router-path WhiFlash/Qwen3-8B-NeuralRouter-df-e3 \
+    --whiflash-neural-router-path dai-cambridge/Qwen3-8B-WhiFlash-NeuralRouter-df-e3 \
     --whiflash-neural-router-threshold 0.5 \
     --dataset mt-bench --max-samples 10 --max-new-tokens 2048
 ```
@@ -139,10 +139,10 @@ uv run benchmark.py \
     --speculative-algorithm WHIFLASH \
     --model-name-or-path Qwen/Qwen3-8B \
     --draft-name-or-path z-lab/Qwen3-8B-DFlash-b16 \
-    --whiflash-eagle-draft WhiFlash/Qwen3-8B-EAGLE3 \
+    --whiflash-eagle-draft dai-cambridge/Qwen3-8B-EAGLE3 \
     --whiflash-drafters ddt-e3 --ddtree-tree-budget 128 \
     --whiflash-router neural \
-    --whiflash-neural-router-path WhiFlash/Qwen3-8B-NeuralRouter-ddt-e3-b128 \
+    --whiflash-neural-router-path dai-cambridge/Qwen3-8B-WhiFlash-NeuralRouter-ddt-e3-b128 \
     --whiflash-neural-router-threshold 1.0 \
     --dataset mt-bench --max-samples 10 --max-new-tokens 2048
 ```
@@ -155,7 +155,7 @@ uv run benchmark.py \
     --speculative-algorithm WHIFLASH \
     --model-name-or-path Qwen/Qwen3-8B \
     --draft-name-or-path z-lab/Qwen3-8B-DFlash-b16 \
-    --whiflash-eagle-draft WhiFlash/Qwen3-8B-EAGLE3 \
+    --whiflash-eagle-draft dai-cambridge/Qwen3-8B-EAGLE3 \
     --whiflash-router entropy \
     --whiflash-entropy-threshold 0.2 \
     --dataset mt-bench --max-samples 10 --max-new-tokens 2048
@@ -183,34 +183,34 @@ uv run benchmark.py \
 ### Released Checkpoints
 
 Our trained checkpoints are published on the Hugging Face Hub under
-[**🤗 WhiFlash**](https://huggingface.co/WhiFlash).
+[**🤗 dai-cambridge**](https://huggingface.co/dai-cambridge).
 
 **EAGLE-3 drafters** (`--whiflash-eagle-draft`, or `--draft-name-or-path` for standalone EAGLE-3):
 
 | Target | EAGLE-3 draft |
 |---|---|
-| `Qwen/Qwen3-8B` | [`WhiFlash/Qwen3-8B-EAGLE3`](https://huggingface.co/WhiFlash/Qwen3-8B-EAGLE3) |
-| `Qwen/Qwen3-4B` | [`WhiFlash/Qwen3-4B-EAGLE3`](https://huggingface.co/WhiFlash/Qwen3-4B-EAGLE3) |
+| `Qwen/Qwen3-8B` | [`dai-cambridge/Qwen3-8B-EAGLE3`](https://huggingface.co/dai-cambridge/Qwen3-8B-EAGLE3) |
+| `Qwen/Qwen3-4B` | [`dai-cambridge/Qwen3-4B-EAGLE3`](https://huggingface.co/dai-cambridge/Qwen3-4B-EAGLE3) |
 
 **WhiFlash-Neural routers** (`--whiflash-neural-router-path`), one per drafter pair:
 
 | Router | Target | `--whiflash-drafters` | `--ddtree-tree-budget` |
 |---|---|---|---|
-| [`WhiFlash/Qwen3-8B-NeuralRouter-df-e3`](https://huggingface.co/WhiFlash/Qwen3-8B-NeuralRouter-df-e3) | `Qwen/Qwen3-8B` | `df-e3` | — |
-| [`WhiFlash/Qwen3-8B-NeuralRouter-ddt-e3-b32`](https://huggingface.co/WhiFlash/Qwen3-8B-NeuralRouter-ddt-e3-b32) | `Qwen/Qwen3-8B` | `ddt-e3` | `32` |
-| [`WhiFlash/Qwen3-8B-NeuralRouter-ddt-e3-b128`](https://huggingface.co/WhiFlash/Qwen3-8B-NeuralRouter-ddt-e3-b128) | `Qwen/Qwen3-8B` | `ddt-e3` | `128` |
-| [`WhiFlash/Qwen3-4B-NeuralRouter-df-e3`](https://huggingface.co/WhiFlash/Qwen3-4B-NeuralRouter-df-e3) | `Qwen/Qwen3-4B` | `df-e3` | — |
-| [`WhiFlash/Qwen3-4B-NeuralRouter-ddt-e3-b32`](https://huggingface.co/WhiFlash/Qwen3-4B-NeuralRouter-ddt-e3-b32) | `Qwen/Qwen3-4B` | `ddt-e3` | `32` |
-| [`WhiFlash/Qwen3-4B-NeuralRouter-ddt-e3-b128`](https://huggingface.co/WhiFlash/Qwen3-4B-NeuralRouter-ddt-e3-b128) | `Qwen/Qwen3-4B` | `ddt-e3` | `128` |
+| [`dai-cambridge/Qwen3-8B-WhiFlash-NeuralRouter-df-e3`](https://huggingface.co/dai-cambridge/Qwen3-8B-WhiFlash-NeuralRouter-df-e3) | `Qwen/Qwen3-8B` | `df-e3` | — |
+| [`dai-cambridge/Qwen3-8B-WhiFlash-NeuralRouter-ddt-e3-b32`](https://huggingface.co/dai-cambridge/Qwen3-8B-WhiFlash-NeuralRouter-ddt-e3-b32) | `Qwen/Qwen3-8B` | `ddt-e3` | `32` |
+| [`dai-cambridge/Qwen3-8B-WhiFlash-NeuralRouter-ddt-e3-b128`](https://huggingface.co/dai-cambridge/Qwen3-8B-WhiFlash-NeuralRouter-ddt-e3-b128) | `Qwen/Qwen3-8B` | `ddt-e3` | `128` |
+| [`dai-cambridge/Qwen3-4B-WhiFlash-NeuralRouter-df-e3`](https://huggingface.co/dai-cambridge/Qwen3-4B-WhiFlash-NeuralRouter-df-e3) | `Qwen/Qwen3-4B` | `df-e3` | — |
+| [`dai-cambridge/Qwen3-4B-WhiFlash-NeuralRouter-ddt-e3-b32`](https://huggingface.co/dai-cambridge/Qwen3-4B-WhiFlash-NeuralRouter-ddt-e3-b32) | `Qwen/Qwen3-4B` | `ddt-e3` | `32` |
+| [`dai-cambridge/Qwen3-4B-WhiFlash-NeuralRouter-ddt-e3-b128`](https://huggingface.co/dai-cambridge/Qwen3-4B-WhiFlash-NeuralRouter-ddt-e3-b128) | `Qwen/Qwen3-4B` | `ddt-e3` | `128` |
 
-Router names spell out what each one was trained for: **`df`** = DFlash, **`ddt`** = DDTree, **`e3`** = EAGLE-3, and **`bN`** = DDTree tree budget `N`. The pair and budget map directly onto the flags, so `Qwen3-8B-NeuralRouter-ddt-e3-b32` routes between DDTree and EAGLE-3 for `Qwen/Qwen3-8B` and is run with `--whiflash-drafters ddt-e3 --ddtree-tree-budget 32`.
+Router names spell out what each one was trained for: **`df`** = DFlash, **`ddt`** = DDTree, **`e3`** = EAGLE-3, and **`bN`** = DDTree tree budget `N`. The pair and budget map directly onto the flags, so `Qwen3-8B-WhiFlash-NeuralRouter-ddt-e3-b32` routes between DDTree and EAGLE-3 for `Qwen/Qwen3-8B` and is run with `--whiflash-drafters ddt-e3 --ddtree-tree-budget 32`.
 
 **Tested target models** (DFlash drafts come from the DFlash authors):
 
 | Target | DFlash draft | EAGLE-3 draft |
 |---|---|---|
-| `Qwen/Qwen3-4B` | `z-lab/Qwen3-4B-DFlash-b16` | `WhiFlash/Qwen3-4B-EAGLE3` |
-| `Qwen/Qwen3-8B` | `z-lab/Qwen3-8B-DFlash-b16` | `WhiFlash/Qwen3-8B-EAGLE3` |
+| `Qwen/Qwen3-4B` | `z-lab/Qwen3-4B-DFlash-b16` | `dai-cambridge/Qwen3-4B-EAGLE3` |
+| `Qwen/Qwen3-8B` | `z-lab/Qwen3-8B-DFlash-b16` | `dai-cambridge/Qwen3-8B-EAGLE3` |
 | `meta-llama/Llama-3.1-8B-Instruct` | `z-lab/LLaMA3.1-8B-Instruct-DFlash-UltraChat` | `yuhuili/EAGLE3-LLaMA3.1-Instruct-8B` |
 
 > ⚠️ **On EAGLE-3 drafters.** Publicly available EAGLE-3 drafters — especially for Qwen3 — are relatively weak, so a comparison against them overstates what cross-paradigm routing buys you. We therefore trained our own Qwen3 EAGLE-3 drafters with [SpecVocab](https://github.com/SamsungLabs/SpecVocab) and report WhiFlash's gains over that *strong* baseline; those are the checkpoints released above and used throughout our scripts. To train your own, use SpecVocab or [SpecForge](https://github.com/sgl-project/SpecForge), the standard EAGLE-3 training framework.
@@ -249,14 +249,19 @@ WhiFlash routes between two excellent standalone drafters and builds on their op
 If you find WhiFlash useful for your research or applications, please cite our paper:
 
 ```bibtex
-@misc{kwon2026whiflash,
-  title={{WhiFlash: Accelerating Speculative Decoding with Token-Level Cross-Paradigm Routing}},
-  author={Young D. Kwon and Miles Williams and Rui Li and Alexandros Kouris and Stylianos I. Venieris},
-  year={2026},
-  eprint={2606.07710},
-  archivePrefix={arXiv},
-  primaryClass={cs.LG},
-  url={https://arxiv.org/abs/2606.07710},
+@inproceedings{kwon-etal-2026-whiflash,
+    title = "{W}hi{F}lash: Accelerating Speculative Decoding with Token-Level Cross-Paradigm Routing",
+    author = "Kwon, Young D. and Williams, Miles and Li, Rui and Kouris, Alexandros and Venieris, Stylianos I.",
+    editor = "Lee, Hung-Yi  and Dev, Sunipa  and Li, Jessy  and Elliott, Desmond",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.findings-emnlp.633/",
+    doi = "10.18653/2026.findings-emnlp.633",
+    pages = "13286--13303",
+    ISBN = "979-8-89176-462-0"
 }
 ```
 
